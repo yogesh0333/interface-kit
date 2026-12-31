@@ -2,7 +2,7 @@
 
 [Live component playground](https://yogesh0333.github.io/interface-kit/)
 
-A small React and TypeScript component playground demonstrating reusable controls and accessible labels, focus states and disabled behavior.
+An interactive React and TypeScript design operations playground. Manage a review queue, explore component variants and validation, and adjust theme tokens. Review changes persist in browser storage using fictional data.
 
 ## Run
 
